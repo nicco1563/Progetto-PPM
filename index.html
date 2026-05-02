@@ -1,0 +1,1857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The New York TImes - Breaking News, US News, World News and Videos</title>
+    <link rel="icon" type="image/x-icon" href="img/icona.png">
+    <link href="css/NYT.css" type="text/css" rel="stylesheet"/>
+    <script src="js/NYT.js"></script>
+
+</head>
+<body>
+<div id="pagina">
+    <div class="barra_superiore">
+        <header class="MainHeader header-desktop" id="header-main">
+            <section class="Fast-Search">
+                <div class="Search">
+                    <div class="Expandable-Search" id="search-container">
+                        <button aria-label="cerca" class="Search-Button" id="toggle-search">
+                            <svg aria-hidden="true" class="Search-Icon" viewBox="0 0 16 16">
+                                <path fill="#333" d="M11.3,9.2C11.7,8.4,12,7.5,12,6.5C12,3.5,9.5,1,6.5,1S1,3.5,1,6.5S3.5,12,6.5,12c1,0,1.9-0.3,2.7-0.7l3.3,3.3c0.3,0.3,0.7,0.4,1.1,0.4s0.8-0.1,1.1-0.4c0.6-0.6,0.6-1.5,0-2.1L11.3,9.2zM6.5,10.3c-2.1,0-3.8-1.7-3.8-3.8c0-2.1,1.7-3.8,3.8-3.8c2.1,0,3.8,1.7,3.8,3.8C10.3,8.6,8.6,10.3,6.5,10.3z"></path>
+                            </svg>
+                        </button>
+                        <form class="Search-Form" id="search-form">
+                            <label for="search-input" style="position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden;">
+                                Cerca nel sito
+                            </label>
+                            <input type="text" placeholder="Search" class="Search-Input" id="search-input">
+                            <button type="submit" class="Go-Button">
+                                GO
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div class="Language-Choice">
+                    <ul class="Language">
+                        <li class="Language-Ordering Actual-Language">
+                            <a class="Language-Botton" href="#" lang="en-US" aria-current="page">U.S.</a>
+                        </li>
+                        <li class="Language-Ordering">
+                            <a class="Language-Botton" href="#" lang="en" aria-current="page">INTERNATIONAL</a>
+                        </li>
+                        <li class="Language-Ordering">
+                            <a class="Language-Botton" href="#" lang="en-CA" aria-current="page">CANADA</a>
+                        </li>
+                        <li class="Language-Ordering">
+                            <a class="Language-Botton" href="#" lang="es-ES" aria-current="page">ESPAÑOL</a>
+                        </li>
+                        <li class="Language-Ordering">
+                            <a class="Language-Botton" href="#" lang="zh-hans" aria-current="page">中文</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="Subscription">
+                    <a class="Sub-Buttons" href="#">SUBSCRIBE FOR €0.50/WEEK</a>
+                    <a class="Sub-Buttons" href="#">LOG IN</a>
+                </div>
+            </section>
+            <section class="Date-Investments">
+                <div>
+                    <div class="Date">
+                        <span>Day, Month XX, Year</span>
+                    </div>
+                    <div class="Object">
+                        <a class="Today" href="#">Today's Paper</a>
+                    </div>
+                </div>
+                <div class="Investments">
+
+                </div>
+            </section>
+            <div class="BoxTitolo">
+                <div class="TitleNYT">
+                    <div class="Title-Text">
+                        <img src="#" alt="NYTLogo">
+                    </div>
+                </div>
+            </div>
+            <nav class="Navigation">
+                <ul class="Nav-Ul">
+                    <li class="Nav-Li">
+                        <a href="#">U.S.</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">World</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Business</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Arts</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Lifestyle</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Opinion</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Video</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Audio</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Games</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Cooking</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Wirecutter</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">The Athletic</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <header class="InPageHeader header-desktop" id="header-sticky">
+            <nav class="InPage-Navigation">
+                <ul class="Nav-UlInPage">
+                    <li class="Nav-Li">
+                        <a href="#">U.S.</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">World</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Business</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Arts</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Lifestyle</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Opinion</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Video</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Audio</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Games</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Cooking</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">Wirecutter</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="Nav-Li">
+                        <a href="#">The Athletic</a>
+                        <button aria-label="Apri menu">
+                            <svg class="Nav-Freccia" viewBox="0 0 13 8" aria-hidden="true" focusable="false">
+                                <polygon fill="#979797" points="6.5,8 0,1.4 1.4,0 6.5,5.2 11.6,0 13,1.4"></polygon>
+                            </svg>
+                        </button>
+                        <div class="dropdown-content">
+                            <div class="dropdown-inner">
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                        <li class="innerNav"><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-column">
+                                    <h3>Lorem ipsum dolor</h3>
+                                    <ul>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                        <li><a href="#">Lorem ipsum dolor</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <header class="header-mobile">
+            <div class="header-mobile-top">
+                <div class="menu-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="logo-placeholder-mobile">LOGO</div>
+                <div class="user-icon">👤</div>
+            </div>
+
+            <div class="header-mobile-bottom">
+                <div class="date">Saturday, May 2, 2026</div>
+                <button class="subscribe-btn-mobile">Subscribe for €0.50/week</button>
+            </div>
+        </header>
+    </div>
+    <div class="ContenutoPagina">
+        <div class="Page-Spacing">
+            <div class="LIVENews-Box">
+                <div class="LIVE-News">
+                    <div class="News-Line">
+                        <section class="LastNews">
+                            <ul class="LIVE-E-List">
+                                <li>
+                                    <div class="LIVE-Title"> <p class="LIVE-Text">LIVE</p></div>
+                                    <ul class="ListaNotLIVE">
+                                        <li class="NotiziaL">
+                                            <a class="LinkNotiziaLive" href="#">
+                                                <p class="TestoNotiziaLive">Notizia Live 1</p>
+                                            <div class="ContenitoreTempoLive">
+                                                <span class="TempoLive">Xh ago</span>
+                                            </div>
+                                            </a>
+                                        </li>
+                                        <li class="NotiziaL">
+                                            <a class="LinkNotiziaLive" href="#">
+                                                <p class="TestoNotiziaLive">Notizia Live 2</p>
+                                                <div class="ContenitoreTempoLive">
+                                                    <span class="TempoLive">Yh ago</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </section>
+                    </div>
+                </div>
+            </div>
+            <div class="SpaziamentoInizioNotizie">
+                <div class="main-news-section">
+                    <div class="GruppoNotizie">
+                        <div class="ScatolaNotizia">
+                            <div class="GrigliaNotizia">
+                                <div class="ContenitoreNotizia">
+                                    <div class="GrigliaNotizia">
+                                        <div class="ColonnaTesto">
+                                            <div class="Notizia">
+                                               <div class="Ordinamento" style="flex-direction: column-reverse">
+                                                   <div style="flex-grow: 1">
+                                                       <div class="Titolo">
+                                                           <a class="LinkNotizia" href="#"> <h1 class="TestoTitoloNotizia"> lorem ipsum dolor sit</h1> </a>
+                                                       </div>
+                                                       <div class="BoxRiassuntoNotizia">
+                                                           <p class="RiassuntoNotizia">lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                                       </div>
+                                                       <div class="DurataNotizia">
+                                                           <div class="BoxDurataNotizia">
+                                                               <p class="TestoDurataNotizia">3 MIN READ</p>
+                                                           </div>
+                                                       </div>
+                                                   </div>
+                                               </div>
+                                            </div>
+                                            <div class="Notizia">
+                                                <div class="Ordinamento" style="flex-direction: column-reverse">
+                                                    <div style="flex-grow: 1">
+                                                        <div class="Titolo">
+                                                            <a class="LinkNotizia" href="#"> <h1 class="TestoTitoloNotizia"> lorem ipsum dolor sit</h1> </a>
+                                                        </div>
+                                                        <div class="BoxRiassuntoNotizia">
+                                                            <p class="RiassuntoNotizia">lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                                        </div>
+                                                        <div class="DurataNotizia">
+                                                            <div class="BoxDurataNotizia">
+                                                                <p class="TestoDurataNotizia">3 MIN READ</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="Notizia">
+                                                <div class="Ordinamento" style="flex-direction: column-reverse">
+                                                    <div style="flex-grow: 1">
+                                                        <div class="Titolo">
+                                                            <a class="LinkNotizia" href="#"> <h1 class="TestoTitoloNotizia"> lorem ipsum dolor sit</h1> </a>
+                                                        </div>
+                                                        <div class="BoxRiassuntoNotizia">
+                                                            <p class="RiassuntoNotizia">lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                                        </div>
+                                                        <div class="DurataNotizia">
+                                                            <div class="BoxDurataNotizia">
+                                                                <p class="TestoDurataNotizia">3 MIN READ</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="ColonnaImmagine">
+                                            <div class="aa">
+                                            <img class="ImmagineNotizia" src="img/Immagine_notizia1.jpg" alt="img">
+                                            </div>
+                                            <p class="CommentoImmagine">Commento dell'immagine soprastante</p>
+                                        </div>
+                                    </div>
+                                    <hr class="LineaOrSepInterNotizia">
+                                    <div class="PiccoleNotizie">
+                                        <div class="BoxPiccoleNotizie">
+                                            <div class="PiccolaNotizia">
+                                                <section>
+                                                    <a href="#">
+                                                        <div class="GrigliaPiccolaNotizia">
+                                                            <div class="ContenutoPiccolaNotizia">
+                                                                <div style="display: flex; flex-direction: column-reverse;" >
+                                                                   <div style="flex-grow: 1">
+                                                                       <div class="InizioPiccolaNotizia"></div>
+                                                                           <div class="BoxPiccolaNotizia">
+                                                                               <p class="TitoloPiccolaNotizia">lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                                                               <div class="DurataPiccolaNotizia">
+                                                                                   <p class="TestoDurataPiccolaNotizia">X min read</p>
+                                                                               </div>
+                                                                           </div>
+                                                                   </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="ImmaginePiccolaNotizia">
+                                                                <figure style="margin: 0;">
+                                                                    <div class="SpazioPiccolaImmagine">
+                                                                        <img class="ImmaginePiccolaNotizia" src="img/Immagine-PiccolaNotizia1.jpg" alt="Img1">
+                                                                    </div>
+                                                                </figure>
+                                                            </div>
+                                                        </div>
+                                                    </a>
+                                                </section>
+                                            </div>
+                                            <div class="PiccolaNotizia">
+                                                <section>
+                                                    <a href="#">
+                                                        <div class="GrigliaPiccolaNotizia">
+                                                            <div class="ContenutoPiccolaNotizia">
+                                                                <div style="display: flex; flex-direction: column-reverse;" >
+                                                                    <div style="flex-grow: 1">
+                                                                        <div class="InizioPiccolaNotizia"></div>
+                                                                        <div class="BoxPiccolaNotizia">
+                                                                            <p class="TitoloPiccolaNotizia">lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                                                            <div class="DurataPiccolaNotizia">
+                                                                                <p class="TestoDurataPiccolaNotizia">X min read</p>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="ImmaginePiccolaNotizia">
+                                                                <figure style="margin: 0;">
+                                                                    <div class="SpazioPiccolaImmagine">
+                                                                        <img class="ImmaginePiccolaNotizia" src="img/Immagine-PiccolaNotizia1.jpg" alt="Img2">
+                                                                    </div>
+                                                                </figure>
+                                                            </div>
+                                                        </div>
+                                                    </a>
+                                                </section>
+                                            </div>
+                                            <div class="PiccolaNotizia">
+                                                <section>
+                                                    <a href="#">
+                                                        <div class="GrigliaPiccolaNotizia">
+                                                            <div class="ContenutoPiccolaNotizia">
+                                                                <div style="display: flex; flex-direction: column-reverse;" >
+                                                                    <div style="flex-grow: 1">
+                                                                        <div class="InizioPiccolaNotizia"></div>
+                                                                        <div class="BoxPiccolaNotizia">
+                                                                            <p class="TitoloPiccolaNotizia">lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                                                            <div class="DurataPiccolaNotizia">
+                                                                                <p class="TestoDurataPiccolaNotizia">X min read</p>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="ImmaginePiccolaNotizia">
+                                                                <figure style="margin: 0;">
+                                                                    <div class="SpazioPiccolaImmagine">
+                                                                        <img class="ImmaginePiccolaNotizia" src="img/Immagine-PiccolaNotizia1.jpg" alt="Img3">
+                                                                    </div>
+                                                                </figure>
+                                                            </div>
+                                                        </div>
+                                                    </a>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ScatolaNotizia">
+                            <div class="GrigliaNotizia">
+                                <div class="ContenitoreNotizia">
+                                    <div class="GrigliaNotizia">
+                                        <div class="ColonnaTesto">
+                                            <div class="Notizia">
+                                                <div class="Ordinamento" style="flex-direction: column-reverse">
+                                                    <div style="flex-grow: 1">
+                                                        <div class="Titolo">
+                                                            <a class="LinkNotizia" href="#"> <h1 class="TestoTitoloNotizia"> lorem ipsum dolor sit</h1> </a>
+                                                        </div>
+                                                        <div class="BoxRiassuntoNotizia">
+                                                            <p class="RiassuntoNotizia">lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                                        </div>
+                                                        <div class="DurataNotizia">
+                                                            <div class="BoxDurataNotizia">
+                                                                <p class="TestoDurataNotizia">3 MIN READ</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="Notizia">
+                                                <div class="Ordinamento" style="flex-direction: column-reverse">
+                                                    <div style="flex-grow: 1">
+                                                        <div class="Titolo">
+                                                            <a class="LinkNotizia" href="#"> <h1 class="TestoTitoloNotizia"> lorem ipsum dolor sit</h1> </a>
+                                                        </div>
+                                                        <div class="BoxRiassuntoNotizia">
+                                                            <p class="RiassuntoNotizia">lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                                        </div>
+                                                        <div class="DurataNotizia">
+                                                            <div class="BoxDurataNotizia">
+                                                                <p class="TestoDurataNotizia">3 MIN READ</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="Notizia">
+                                                <div class="Ordinamento" style="flex-direction: column-reverse">
+                                                    <div style="flex-grow: 1">
+                                                        <div class="Titolo">
+                                                            <a class="LinkNotizia" href="#"> <h1 class="TestoTitoloNotizia"> lorem ipsum dolor sit</h1> </a>
+                                                        </div>
+                                                        <div class="BoxRiassuntoNotizia">
+                                                            <p class="RiassuntoNotizia">lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                                        </div>
+                                                        <div class="DurataNotizia">
+                                                            <div class="BoxDurataNotizia">
+                                                                <p class="TestoDurataNotizia">3 MIN READ</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="ColonnaImmagine">
+                                            <div class="aa">
+                                                <img class="ImmagineNotizia" src="img/Immagine_notizia1.jpg" alt="img">
+                                            </div>
+                                            <figcaption class="CommentoImmagine">Commento dell'immagine soprastante</figcaption>
+                                        </div>
+                                    </div>
+                                    <hr class="LineaOrSepInterNotizia">
+                                    <div class="PiccoleNotizie">
+                                        <div class="BoxPiccoleNotizie">
+                                            <div class="PiccolaNotizia">
+                                                <section>
+                                                    <a href="#">
+                                                        <div class="GrigliaPiccolaNotizia">
+                                                            <div class="ContenutoPiccolaNotizia">
+                                                                <div style="display: flex; flex-direction: column-reverse;" >
+                                                                    <div style="flex-grow: 1">
+                                                                        <div class="InizioPiccolaNotizia"></div>
+                                                                        <div class="BoxPiccolaNotizia">
+                                                                            <p class="TitoloPiccolaNotizia">lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                                                            <div class="DurataPiccolaNotizia">
+                                                                                <p class="TestoDurataPiccolaNotizia">X min read</p>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="ImmaginePiccolaNotizia">
+                                                                <figure style="margin: 0;">
+                                                                    <div class="SpazioPiccolaImmagine">
+                                                                        <img class="ImmaginePiccolaNotizia" src="img/Immagine-PiccolaNotizia1.jpg" alt="Img4">
+                                                                    </div>
+                                                                </figure>
+                                                            </div>
+                                                        </div>
+                                                    </a>
+                                                </section>
+                                            </div>
+                                            <div class="PiccolaNotizia">
+                                                <section>
+                                                    <a href="#">
+                                                        <div class="GrigliaPiccolaNotizia">
+                                                            <div class="ContenutoPiccolaNotizia">
+                                                                <div style="display: flex; flex-direction: column-reverse;" >
+                                                                    <div style="flex-grow: 1">
+                                                                        <div class="InizioPiccolaNotizia"></div>
+                                                                        <div class="BoxPiccolaNotizia">
+                                                                            <p class="TitoloPiccolaNotizia">lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                                                            <div class="DurataPiccolaNotizia">
+                                                                                <p class="TestoDurataPiccolaNotizia">X min read</p>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="ImmaginePiccolaNotizia">
+                                                                <figure style="margin: 0;">
+                                                                    <div class="SpazioPiccolaImmagine">
+                                                                        <img class="ImmaginePiccolaNotizia" src="img/Immagine-PiccolaNotizia1.jpg" alt="Img5">
+                                                                    </div>
+                                                                </figure>
+                                                            </div>
+                                                        </div>
+                                                    </a>
+                                                </section>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ScatolaNotizia">
+                            <div class="GrigliaNotizia">
+                                <div class="ContenitoreNotizia">
+                                    <div class="GrigliaNotizia">
+                                        <div class="ColonnaTesto">
+                                            <div class="Notizia">
+                                                <div class="Ordinamento" style="flex-direction: column-reverse">
+                                                    <div style="flex-grow: 1">
+                                                        <div class="Titolo">
+                                                            <a class="LinkNotizia" href="#"> <h1 class="TestoTitoloNotizia"> lorem ipsum dolor sit</h1> </a>
+                                                        </div>
+                                                        <div class="BoxRiassuntoNotizia">
+                                                            <p class="RiassuntoNotizia">lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                                        </div>
+                                                        <div class="DurataNotizia">
+                                                            <div class="BoxDurataNotizia">
+                                                                <p class="TestoDurataNotizia">3 MIN READ</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="ColonnaImmagine">
+                                            <div class="aa">
+                                                <img class="ImmagineNotizia" src="img/Immagine_notizia1.jpg" alt="img">
+                                            </div>
+                                            <figcaption class="CommentoImmagine">Commento dell'immagine soprastante</figcaption>
+                                        </div>
+                                    </div>
+                                    <hr class="LineaOrSepInterNotizia">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <aside class="sidebar-right">
+                        <div class="main-story">
+                            <div class="image-grid">
+                                <div class="img-cont">
+                                    <img src="#" alt="img1">
+                                </div>
+                                <div class="img-cont">
+                                    <img src="#" alt="img2">
+                                </div>
+                                <div class="img-cont">
+                                    <img src="#" alt="img3">
+                                </div>
+                                <div class="img-cont">
+                                    <img src="#" alt="img4">
+                                </div>
+                            </div>
+                            <div class="main-story-content">
+                                <a href="#">lorem ipsum dolor sit amet consectetur adipiscing elit</a>
+                                <p>lorem ipsum dolor sit amet consectetur adipiscing elit lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                            </div>
+                            </div>
+                        <hr>
+                        <div class="sub-stories">
+                            <article class="sub-story">
+                                <div class="image-container-Sub-story">
+                                    <img src="#" alt="img">
+                                </div>
+                                <div class="sub-story-text">
+                                    <a href="#">lorem ipsum dolor sit amet consectetur adipiscing elit</a>
+                                    <p class="read-time">3 MIN READ</p>
+                                </div>
+                            </article>
+
+                            <article class="sub-story">
+                                <div class="image-container-Sub-story">
+                                    <img src="#" alt="img">
+                                </div>
+                                <div class="sub-story-text">
+                                    <a href="#">lorem ipsum dolor sit amet consectetur adipiscing elit</a>
+                                    <p class="read-time">6 MIN READ</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="nav-controls">
+                            <button class="nav-btn">‹</button>
+                            <button class="nav-btn">›</button>
+                        </div>
+                        <div class="Opinions">
+                            <a href="#"> Opinion </a>
+                            <ul>
+                                <li class="Opinion-Element">
+                                    <h1> Chi ha l'opinione </h1>
+                                    <a> lorem ipsum dolor sit amet consectetur adipiscing elit</a>
+                                    <p class="read-time">6 MIN READ</p>
+                                </li>
+                                <li class="Opinion-Element">
+                                    <h1> Chi ha l'opinione </h1>
+                                    <a> lorem ipsum dolor sit amet consectetur adipiscing elit</a>
+                                    <p class="read-time">3 MIN READ</p>
+                                </li>
+                                <li class="Opinion-Element">
+                                    <h1> Chi ha l'opinione </h1>
+                                    <a> lorem ipsum dolor sit amet consectetur adipiscing elit</a>
+                                    <p class="read-time">5 MIN READ</p>
+                                </li>
+                                <li class="Opinion-Element">
+                                    <h1> Chi ha l'opinione </h1>
+                                    <a> lorem ipsum dolor sit amet consectetur adipiscing elit</a>
+                                    <p class="read-time">2 MIN READ</p>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="Most-Shared">
+                            <a href="#"> Most Shared</a>
+                            <ul>
+                                <li class="MS-News">
+                                    <div class="MS-Content">
+                                        <a class="MS-Title">lorem ipsum dolor sit amet consectetur adipiscing elit</a>
+                                        <p class="read-time">1 MIN READ</p>
+                                    </div>
+                                    <div class="image-container-MS">
+                                        <img src="#" alt="img">
+                                    </div>
+                                </li>
+                                <li class="MS-News">
+                                    <div class="MS-Content">
+                                        <a class="MS-Title">lorem ipsum dolor sit amet consectetur adipiscing elit</a>
+                                        <p class="read-time">1 MIN READ</p>
+                                    </div>
+                                    <div class="image-container-MS">
+                                        <img src="#" alt="img">
+                                    </div>
+                                </li>
+                                <li class="MS-News">
+                                    <div class="MS-Content">
+                                        <a class="MS-Title">lorem ipsum dolor sit amet consectetur adipiscing elit</a>
+                                        <p class="read-time">3 MIN READ</p>
+                                    </div>
+                                    <div class="image-container-MS">
+                                        <img src="#" alt="img">
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+                <section class="video-section">
+                    <h1 class="section-title">lorem ipsum dolor sit amet consectetur adipiscing elit</h1>
+
+                    <div class="video-grid">
+                        <article class="video-item">
+                            <div class="video-placeholder tall">video</div>
+                            <h2 class="video-headline">Titolo Video</h2>
+                        </article>
+
+                        <article class="video-item">
+                            <div class="video-placeholder">video</div>
+                            <h2 class="video-headline">Titolo Video</h2>
+                        </article>
+
+                        <article class="video-item">
+                            <div class="video-placeholder">video</div>
+                            <span class="video-category">OPINION</span>
+                            <h2 class="video-headline">Titolo Video</h2>
+                        </article>
+
+                        <article class="video-item">
+                            <div class="video-placeholder">video</div>
+                            <h2 class="video-headline">Titolo Video</h2>
+                        </article>
+
+                        <article class="video-item">
+                            <div class="video-placeholder">video</div>
+                            <span class="video-category">COOKING</span>
+                            <h2 class="video-headline">Titolo Video</h2>
+                        </article>
+                    </div>
+                </section>
+                <section class="central-img-section">
+                    <h3 class="section-label">More News</h3>
+
+                    <div class="news-main-container">
+
+                        <div class="news-column side-stories">
+                            <article class="story">
+                                <h2 class="story-title">lorem ipsum dolor sit amet consectetur adipiscing elit</h2>
+                                <p class="story-summary">lorem ipsum dolor sit amet consectetur adipiscing elit lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                <span class="read-time">4 MIN READ</span>
+                            </article>
+                            <hr class="separator">
+                            <article class="story">
+                                <h2 class="story-title">Lorem ipsum dolor sit amet consectetur adipiscing elit</h2>
+                                <p class="story-summary">Lorem ipsum dolor sit amet consectetur adipiscing elit Lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                <span class="read-time">2 MIN READ</span>
+                            </article>
+                        </div>
+
+                        <div class="news-column center-image">
+                            <div class="img-placeholder">img</div>
+                            <span class="caption">Steve Pyke/Getty Images</span>
+                        </div>
+
+                        <div class="news-column side-stories">
+                            <article class="story">
+                                <h2 class="story-title">Lorem ipsum dolor sit amet consectetur adipiscing elit</h2>
+                                <p class="story-summary">Lorem ipsum dolor sit amet consectetur adipiscing elit Lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                <span class="read-time">2 MIN READ</span>
+                            </article>
+                            <hr class="separator">
+                            <article class="story">
+                                <h2 class="story-title">Lorem ipsum dolor sit amet consectetur adipiscing elit</h2>
+                                <p class="story-summary">Lorem ipsum dolor sit amet consectetur adipiscing elit Lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                                <span class="read-time">2 MIN READ</span>
+                            </article>
+                        </div>
+
+                        <div class="news-column short-list">
+                            <article class="short-story">
+                                <h1 class="short-title">Lorem ipsum dolor sit amet consectetur adipiscing elit</h1>
+                                <span class="read-time">3 MIN READ</span>
+                            </article>
+                            <article class="short-story">
+                                <h1 class="short-title">Lorem ipsum dolor sit amet consectetur adipiscing elit</h1>
+                                <span class="read-time">2 MIN READ</span>
+                            </article>
+                            <article class="short-story">
+                                <h1 class="short-title">Lorem ipsum dolor sit amet consectetur adipiscing elit Lorem ipsum dolor sit amet consectetur adipiscing elit</h1>
+                                <span class="read-time">4 MIN READ</span>
+                            </article>
+                            <article class="short-story">
+                                <h1 class="short-title">Lorem ipsum dolor sit amet consectetur adipiscing elit</h1>
+                                <span class="read-time">3 MIN READ</span>
+                            </article>
+                            <article class="short-story">
+                                <h1 class="short-title">Lorem ipsum dolor sit amet consectetur adipiscing elit</h1>
+                                <span class="read-time">3 MIN READ</span>
+                            </article>
+                        </div>
+
+                    </div>
+                </section>
+                <section class="well-section">
+                    <h1 class="well-label">Well</h1>
+
+                    <div class="well-grid">
+                        <article class="well-item">
+                            <div class="well-img-container">
+                                <div class="well-placeholder">img</div>
+                            </div>
+                            <div class="well-content">
+                                <span class="well-author">Autore</span>
+                                <h2 class="well-title">Lorem ipsum dolor sit amet consectetur adipiscing elit</h2>
+                                <span class="well-read-time">4 MIN READ</span>
+                            </div>
+                        </article>
+                        <article class="well-item">
+                            <div class="well-img-container">
+                                <div class="well-placeholder">img</div>
+                            </div>
+                            <div class="well-content">
+                                <span class="well-author">Autore</span>
+                                <h2 class="well-title">Lorem ipsum dolor sit amet consectetur adipiscing elit</h2>
+                                <span class="well-read-time">6 MIN READ</span>
+                            </div>
+                        </article>
+                        <article class="well-item">
+                            <div class="well-img-container">
+                                <div class="well-placeholder">img</div>
+                            </div>
+                            <div class="well-content">
+                                <span class="well-author">Autore</span>
+                                <h2 class="well-title">Lorem ipsum dolor sit amet consectetur adipiscing elit</h2>
+                                <span class="well-read-time">4 MIN READ</span>
+                            </div>
+                        </article>
+                        <article class="well-item">
+                            <div class="well-img-container">
+                                <div class="well-placeholder">img</div>
+                            </div>
+                            <div class="well-content">
+                                <span class="well-author">Autore</span>
+                                <h2 class="well-title">Lorem ipsum dolor sit amet consectetur adipiscing elit</h2>
+                                <span class="well-read-time">4 MIN READ</span>
+                            </div>
+                        </article>
+                        <article class="well-item">
+                            <div class="well-img-container">
+                                <div class="well-placeholder">img</div>
+                            </div>
+                            <div class="well-content">
+                                <span class="well-author">Autore</span>
+                                <h2 class="well-title">Lorem ipsum dolor sit amet consectetur adipiscing elit</h2>
+                                <span class="well-read-time">4 MIN READ</span>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+                <section class="games-section">
+                    <div class="games-header">
+                        <span class="games-title">Games</span>
+                        <span class="games-subtitle">Daily puzzles</span>
+                    </div>
+
+                    <div class="games-row">
+                        <div class="game-item">
+                            <div class="game-info">
+                                <h1 class="game-name">Nome Gioco</h1>
+                                <p class="game-desc">Lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                            </div>
+                            <div class="game-icon-placeholder">img</div>
+                        </div>
+
+                        <div class="game-item">
+                            <div class="game-info">
+                                <h1 class="game-name">Nome Gioco</h1>
+                                <p class="game-desc">Lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                            </div>
+                            <div class="game-icon-placeholder">img</div>
+                        </div>
+
+                        <div class="game-item">
+                            <div class="game-info">
+                                <h1 class="game-name">Nome Gioco</h1>
+                                <p class="game-desc">Lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                            </div>
+                            <div class="game-icon-placeholder">img</div>
+                        </div>
+                    </div>
+                    <div class="games-row">
+                        <div class="game-item">
+                            <div class="game-info">
+                                <h1 class="game-name">Nome Gioco</h1>
+                                <p class="game-desc">Lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                            </div>
+                            <div class="game-icon-placeholder">img</div>
+                        </div>
+
+                        <div class="game-item">
+                            <div class="game-info">
+                                <h1 class="game-name">Nome Gioco</h1>
+                                <p class="game-desc">Lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                            </div>
+                            <div class="game-icon-placeholder">img</div>
+                        </div>
+
+                        <div class="game-item">
+                            <div class="game-info">
+                                <h1 class="game-name">Nome Gioco</h1>
+                                <p class="game-desc">Lorem ipsum dolor sit amet consectetur adipiscing elit</p>
+                            </div>
+                            <div class="game-icon-placeholder">img</div>
+                        </div>
+                    </div>
+                </section>
+                <section class="news-section-grid">
+                    <h1 class="news-grid-label">NEWS</h1>
+
+                    <div class="news-container">
+                        <article class="news-block">
+                            <span class="category-label">Categoria</span>
+                            <div class="img-placeholder-rect">img</div>
+                            <ul class="news-sub-stories">
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                            </ul>
+                        </article>
+                        <article class="news-block">
+                            <span class="category-label">Categoria</span>
+                            <div class="img-placeholder-rect">img</div>
+                            <ul class="news-sub-stories">
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                            </ul>
+                        </article>
+                        <article class="news-block">
+                            <span class="category-label">Categoria</span>
+                            <div class="img-placeholder-rect">img</div>
+                            <ul class="news-sub-stories">
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                            </ul>
+                        </article>
+                        <article class="news-block">
+                            <span class="category-label">Categoria</span>
+                            <div class="img-placeholder-rect">img</div>
+                            <ul class="news-sub-stories">
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                            </ul>
+                        </article>
+                        <article class="news-block">
+                            <span class="category-label">Categoria</span>
+                            <div class="img-placeholder-rect">img</div>
+                            <ul class="news-sub-stories">
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                            </ul>
+                        </article>
+                        <article class="news-block">
+                            <span class="category-label">Categoria</span>
+                            <div class="img-placeholder-rect">img</div>
+                            <ul class="news-sub-stories">
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                            </ul>
+                        </article>
+                        <article class="news-block">
+                            <span class="category-label">Categoria</span>
+                            <div class="img-placeholder-rect">img</div>
+                            <ul class="news-sub-stories">
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                                <li>Lorem ipsum dolor sit amet consectetur adipiscing elit</li>
+                            </ul>
+                        </article>
+                    </div>
+                </section>
+                <footer class="nyt-footer">
+                    <div class="footer-logo-container">
+                        <div class="logo-placeholder">LOGO</div>
+                    </div>
+                    <div class="footer-main-grid">
+                        <div class="footer-column">
+                            <h1>Lorem Ipsium</h1>
+                            <ul>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                            </ul>
+                        </div>
+
+                        <div class="footer-column">
+                            <h1>Lorem Ipsium</h1>
+                            <ul>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                            </ul>
+                        </div>
+
+                        <div class="footer-column">
+                            <h1>Lorem Ipsium</h1>
+                            <ul>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                            </ul>
+                        </div>
+
+                        <div class="footer-column">
+                            <h1>Lorem Ipsium</h1>
+                            <ul>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                            </ul>
+                        </div>
+
+                        <div class="footer-column">
+                            <h1>Lorem Ipsium</h1>
+                            <ul>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                            </ul>
+                        </div>
+
+                        <div class="footer-column account-section">
+                            <h1>Lorem Ipsium</h1>
+                            <ul class="account-actions">
+                                <li><strong>Lorem Ipsium</strong></li>
+                                <li><strong>Lorem Ipsium</strong></li>
+                                <li><strong>Lorem Ipsium</strong></li>
+                                <li><strong>Lorem Ipsium</strong></li>
+                            </ul>
+                            <ul class="account-secondary">
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                            </ul>
+                            <hr>
+                            <ul class="account-secondary">
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                                <li>Lorem Ipsium</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="footer-bottom">
+                        <p class="copyright">Compagnia Copyright</p>
+                        <nav class="bottom-links">
+                            <a href="#">Link 1</a>
+                            <a href="#">Link 2</a>
+                            <a href="#">Link 3</a>
+                            <a href="#">Link 4</a>
+                            <a href="#">Link 5</a>
+                            <a href="#">Link 6</a>
+                            <a href="#">Link 7</a>
+                            <a href="#">Link 8</a>
+                            <a href="#">Link 9</a>
+                            <a href="#">Link 10</a>
+                            <a href="#">Link 11</a>
+                            <a href="#">Link 12</a>
+                            <a href="#">Link 13</a>
+                        </nav>
+                    </div>
+                </footer>
+                <footer class="mobile-footer">
+
+                    <div class="footer-logo-placeholder">LOGO</div>
+
+                    <nav class="footer-mobile-nav">
+                        <div class="nav-item">NEWS</div>
+                        <div class="nav-item">ARTS</div>
+                        <div class="nav-item">LIFESTYLE</div>
+                        <div class="nav-item">OPINION</div>
+                        <div class="nav-item">MORE</div>
+                    </nav>
+
+                    <div class="footer-legal">
+                        <p class="copyright">Compagnia Copyright</p>
+                        <div class="legal-links">
+                            <a href="#">Link 1</a>
+                            <a href="#">Link 2</a>
+                            <a href="#">Link 3</a>
+                            <a href="#">Link 4</a>
+                            <a href="#">Link 5</a>
+                            <a href="#">Link 6</a>
+                            <a href="#">Link 7</a>
+                            <a href="#">Link 8</a>
+                            <a href="#">Link 9</a>
+                            <a href="#">Link 10</a>
+                            <a href="#">Link 11</a>
+                            <a href="#">Link 12</a>
+                            <a href="#">Link 13</a>
+                        </div>
+                        <a href="#" class="privacy-pref">Manage Privacy Preferences</a>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
